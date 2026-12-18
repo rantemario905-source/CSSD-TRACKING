@@ -1,4 +1,31 @@
-.env
+# Dependencies
 node_modules/
-.next/
+
+# Build output
+dist/
+dist-ssr/
+
+# Environment (jangan pernah di-commit)
+.env
+.env.local
+.env.*.local
+
+# Data rahasia (jangan pernah di-commit)
+secret-key*.txt
+supabase-secret*.txt
+*.pem
+
+# Supabase CLI temp
+supabase/.temp/
+
+# Editor & OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
 *.log
+npm-debug.log*
